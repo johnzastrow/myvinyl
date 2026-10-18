@@ -2,6 +2,17 @@
 
 All notable changes to myvinyl. Versions follow [semantic versioning](https://semver.org/).
 
+## 0.10.2 - 2026-10-18
+
+### Added
+- **MIT License** (`LICENSE`) and `NOTICE.md`. The notice excludes the album artwork shown
+  in three user guide screenshots, states that myvinyl is not affiliated with Discogs and
+  that anyone running it must follow the Discogs API Terms of Use, and covers trademarks.
+  The license is declared in `pyproject.toml`; the README has a License section.
+
+### Removed
+- `.coverage` (a local test-coverage database) from the repository; it is now ignored.
+
 ## 0.10.1 - 2026-10-11
 
 ### Changed

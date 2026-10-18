@@ -387,9 +387,22 @@ myvinyl/
 
 ---
 
+## License
+
+myvinyl is a personal project, released under the [MIT License](LICENSE). It comes with no
+support and no access to any running instance: if you want to use or change it, fork the
+repository. The album artwork in three guide screenshots, Discogs data and the trademarks
+mentioned here are not covered; see [NOTICE.md](NOTICE.md). Anyone running myvinyl must follow
+the [Discogs API Terms of Use](https://support.discogs.com/hc/en-us/articles/360009334593-API-Terms-of-Use).
+
+---
+
 ## Changelog
 
 The full history is in [CHANGELOG.md](CHANGELOG.md).
+
+### 0.10.2 - 2026-10-18
+- **Docs:** MIT License, with a NOTICE for third-party artwork, Discogs and trademarks.
 
 ### 0.10.1 - 2026-10-11
 - **Docs:** user guide covers every feature, with a new How myvinyl uses Discogs section (#28).
@@ -448,5 +461,6 @@ The full history is in [CHANGELOG.md](CHANGELOG.md).
 
 ---
 
-<sub>myvinyl is a personal project and is not affiliated with Discogs or the Buffalo Bills.
-Album data and images come from <a href="https://www.discogs.com">Discogs</a>.</sub>
+<sub>myvinyl is a personal project, MIT licensed. It uses the Discogs API but is not affiliated
+with, sponsored or endorsed by Discogs, and is not affiliated with the Buffalo Bills. Album data
+and images come from <a href="https://www.discogs.com">Discogs</a>.</sub>
