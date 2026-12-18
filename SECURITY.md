@@ -59,6 +59,17 @@ re-checked and still hold. No Critical or High findings.
   `markdown-it-py` with raw HTML disabled, so any HTML in it is escaped. It is the only
   content marked safe for templates (`Markup`); no user input reaches it. No CSP change.
 
+### Supply chain (0.10.3)
+- The Dockerfile pins its images by digest ([#7](https://github.com/johnzastrow/myvinyl/issues/7)),
+  and CI pins its actions by commit. Pinned images get no security updates by themselves:
+  merge Dependabot's weekly digest updates, then rebuild on the server.
+- CI runs `pip-audit` against `uv.lock` on every push to `main` and every pull request
+  ([#8](https://github.com/johnzastrow/myvinyl/issues/8)), with a read-only token
+  and no secrets. It doesn't run on a schedule; Dependabot alerts cover advisories
+  published between pushes.
+- After each major feature, review the new code and add a section here, as for 0.9.0 and
+  0.10.0 above.
+
 ### Notes
 - Decrypted tokens are cached in process memory while in use (one process). Losing or
   changing `MYVINYL_TOKEN_KEY` makes stored tokens unreadable; users fall back to
@@ -158,9 +169,6 @@ misconfiguration, error handling, logging, supply chain), plus a dependency audi
   brute-force protection; admins can still reset passwords.
 - **Admin power:** By design, admins can read and change every collection and reset any
   password. Give the admin role only to people you'd trust with everything.
-- **Image pinning:** The Dockerfile pins `python:3.13-slim` and `uv:0.11.20` by tag. For
-  stricter supply-chain control, pin them by digest and rebuild regularly for security
-  updates.
 - **Backups:** Automatic backups sit on the same disk as the database. Copy them off the
   server (see `deploy/DEPLOY.md`).
 - **Single process:** Rate limits and the job queue are in memory, so they reset on

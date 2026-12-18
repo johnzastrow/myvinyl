@@ -348,7 +348,7 @@ is described step by step in **[deploy/DEPLOY.md](deploy/DEPLOY.md)**:
 
 ```powershell
 uv sync                                        # install, including dev tools
-uv run pytest                                  # 83 tests; Discogs is faked, no network
+uv run pytest                                  # Discogs is faked, no network
 uv run ruff check --fix . ; uv run ruff format .
 ```
 
@@ -400,6 +400,11 @@ the [Discogs API Terms of Use](https://support.discogs.com/hc/en-us/articles/360
 ## Changelog
 
 The full history is in [CHANGELOG.md](CHANGELOG.md).
+
+### 0.10.3 - 2026-12-17
+- **Fixed:** the Docker image builds again (0.10.2 didn't).
+- **Security:** `opentelemetry-api` denial-of-service fix; Docker images pinned by digest (#7).
+- **Added:** CI with tests, ruff, `pip-audit`, and an image build; weekly Dependabot updates (#8).
 
 ### 0.10.2 - 2026-10-18
 - **Docs:** MIT License, with a NOTICE for third-party artwork, Discogs and trademarks.

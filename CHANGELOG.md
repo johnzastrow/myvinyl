@@ -2,6 +2,27 @@
 
 All notable changes to myvinyl. Versions follow [semantic versioning](https://semver.org/).
 
+## 0.10.3 - 2026-12-17
+
+### Security
+- **`opentelemetry-api` updated from 1.45.1 to 1.45.2** (installed by FastAPI), fixing a
+  denial of service through slow `traceparent` header parsing (GHSA-mf5v-w3w3-f6cg,
+  CVE-2026-126360).
+- **Docker images pinned by digest** ([#7](https://github.com/johnzastrow/myvinyl/issues/7)):
+  the Python and uv images can no longer change under an unchanged Dockerfile. The unpinned
+  `docker/dockerfile:1` build frontend, which nothing needed, is gone.
+
+### Fixed
+- **The Docker image builds again.** 0.10.2 declared `LICENSE` and `NOTICE.md` as license
+  files, but the Dockerfile didn't copy them, so `docker compose up -d --build` failed.
+
+### Added
+- **Continuous integration** ([#8](https://github.com/johnzastrow/myvinyl/issues/8)):
+  tests with the coverage floor, ruff, `pip-audit` against `uv.lock`, and an image build run
+  on every push to `main` and every pull request.
+- **Dependabot** proposes weekly updates to Python packages, image digests, and GitHub
+  Actions.
+
 ## 0.10.2 - 2026-10-18
 
 ### Added

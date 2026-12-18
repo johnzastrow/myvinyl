@@ -18,8 +18,6 @@ Legend: **(decision)** needs an answer before work starts.
 ## Next up
 - [ ] Token key rotation ([#17](https://github.com/johnzastrow/myvinyl/issues/17))
 - [ ] Copy automatic backups off the server ([#6](https://github.com/johnzastrow/myvinyl/issues/6))
-- [ ] Pin the Docker base images by digest ([#7](https://github.com/johnzastrow/myvinyl/issues/7))
-- [ ] Security review after major changes; `pip-audit` on dependency bumps ([#8](https://github.com/johnzastrow/myvinyl/issues/8))
 - [ ] (decision) Second factor, Caddy forward-auth, or VPN ([#4](https://github.com/johnzastrow/myvinyl/issues/4))
 - [ ] (decision) Email through SMTP2GO: invites, password reset, price alerts ([#5](https://github.com/johnzastrow/myvinyl/issues/5))
 
@@ -34,6 +32,7 @@ Legend: **(decision)** needs an answer before work starts.
 - [ ] Collection-wide value history chart ([#16](https://github.com/johnzastrow/myvinyl/issues/16))
 
 ## Done
+- [x] 0.10.3: Docker images pinned by digest ([#7](https://github.com/johnzastrow/myvinyl/issues/7)); CI with `pip-audit`, and Dependabot ([#8](https://github.com/johnzastrow/myvinyl/issues/8))
 - [x] 0.10.1: user guide gaps filled, including Discogs features ([#28](https://github.com/johnzastrow/myvinyl/issues/28))
 - [x] 0.10.0: in-app user guide, linked from every page ([#21](https://github.com/johnzastrow/myvinyl/issues/21))
 - [x] 0.9.0: sync your own Discogs collection; sleeve grade ([#22](https://github.com/johnzastrow/myvinyl/issues/22), [#10](https://github.com/johnzastrow/myvinyl/issues/10))
