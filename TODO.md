@@ -16,12 +16,12 @@ Legend: **(decision)** needs an answer before work starts.
   - Keep the user guide updated with each phase.
 
 ## Next up
-- [ ] Token key rotation ([#17](https://github.com/johnzastrow/myvinyl/issues/17))
 - [ ] Copy automatic backups off the server ([#6](https://github.com/johnzastrow/myvinyl/issues/6))
 - [ ] (decision) Second factor, Caddy forward-auth, or VPN ([#4](https://github.com/johnzastrow/myvinyl/issues/4))
 - [ ] (decision) Email through SMTP2GO: invites, password reset, price alerts ([#5](https://github.com/johnzastrow/myvinyl/issues/5))
 
 ## Ideas, not scheduled
+- [ ] Token key rotation ([#17](https://github.com/johnzastrow/myvinyl/issues/17)): deferred 2026-12-17, proposed design on the issue
 - [ ] Condition-based price suggestions from Discogs ([#9](https://github.com/johnzastrow/myvinyl/issues/9))
 - [ ] Reports as a downloadable PDF ([#11](https://github.com/johnzastrow/myvinyl/issues/11))
 - [ ] Detailed printable report: full details for each album ([#27](https://github.com/johnzastrow/myvinyl/issues/27))
