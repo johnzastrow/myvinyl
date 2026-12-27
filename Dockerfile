@@ -2,7 +2,7 @@
 # Images are pinned by digest so builds are repeatable; Dependabot proposes new digests weekly.
 
 # --- Build: install locked dependencies and the app into a virtualenv ----------------------
-FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7 AS build
+FROM python:3.13-slim@sha256:8ecf205d1da0963036b80808e1d91b2a92c6eb305ecf9e663b5b4934e33d0f1f AS build
 COPY --from=ghcr.io/astral-sh/uv:0.11.20@sha256:eaa5f1a3305307aaf9e67fe2bbba1d85ebbb2d8a63bce23af21797bfafbe0f8b /uv /usr/local/bin/uv
 WORKDIR /app
 ENV UV_COMPILE_BYTECODE=1 \
@@ -18,7 +18,7 @@ COPY src ./src
 RUN uv sync --locked --no-dev --no-editable
 
 # --- Runtime -------------------------------------------------------------------------------
-FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
+FROM python:3.13-slim@sha256:8ecf205d1da0963036b80808e1d91b2a92c6eb305ecf9e663b5b4934e33d0f1f
 RUN groupadd --system --gid 10001 myvinyl \
  && useradd --system --uid 10001 --gid myvinyl --home-dir /data --shell /usr/sbin/nologin myvinyl \
  && mkdir -p /data \
